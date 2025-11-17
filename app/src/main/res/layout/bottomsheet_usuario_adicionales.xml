@@ -1,0 +1,37 @@
+<!-- res/layout/bottomsheet_adicionales.xml -->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="vertical" android:padding="16dp"
+    android:layout_width="match_parent" android:layout_height="wrap_content">
+
+    <TextView
+        android:id="@+id/tvwTitle"
+        android:text="Elige adicionales" android:textStyle="bold"
+        android:textSize="16sp"
+        android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+
+    <!-- Aquí pones tu lista: LinearLayout vertical o RecyclerView -->
+    <LinearLayout
+        android:id="@+id/listAdicionales"
+        android:orientation="vertical"
+        android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:paddingTop="8dp"/>
+
+    <!-- Barra de acciones (equivalente a mtrl_picker_actions) -->
+    <LinearLayout
+        android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:orientation="horizontal" android:gravity="end" android:paddingTop="8dp">
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnCancelar"
+            style="@style/Widget.Material3.Button.OutlinedButton"
+            android:text="Cancelar"
+            android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnAplicar"
+            style="@style/Widget.Material3.Button"
+            android:text="Aplicar"
+            android:layout_marginStart="12dp"
+            android:layout_width="wrap_content" android:layout_height="wrap_content"/>
+    </LinearLayout>
+</LinearLayout>

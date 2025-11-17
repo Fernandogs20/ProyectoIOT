@@ -1,0 +1,83 @@
+[debug] [2025-10-20T22:47:46.621Z] ----------------------------------------------------------------------
+[debug] [2025-10-20T22:47:46.628Z] Command:       C:\Program Files\nodejs\node.exe C:\Users\User\AppData\Roaming\npm\node_modules\firebase-tools\lib\bin\firebase.js deploy --only functions
+[debug] [2025-10-20T22:47:46.629Z] CLI Version:   14.20.0
+[debug] [2025-10-20T22:47:46.629Z] Platform:      win32
+[debug] [2025-10-20T22:47:46.629Z] Node Version:  v22.14.0
+[debug] [2025-10-20T22:47:46.630Z] Time:          Mon Oct 20 2025 17:47:46 GMT-0500 (hora estándar de Perú)
+[debug] [2025-10-20T22:47:46.630Z] ----------------------------------------------------------------------
+[debug] 
+[debug] [2025-10-20T22:47:46.809Z] > command requires scopes: ["email","openid","https://www.googleapis.com/auth/cloudplatformprojects.readonly","https://www.googleapis.com/auth/firebase","https://www.googleapis.com/auth/cloud-platform"]
+[debug] [2025-10-20T22:47:46.809Z] > authorizing via signed-in user (a20206311@pucp.edu.pe)
+[debug] [2025-10-20T22:47:46.810Z] [iam] checking project appventure-ba3f6 for permissions ["cloudfunctions.functions.create","cloudfunctions.functions.delete","cloudfunctions.functions.get","cloudfunctions.functions.list","cloudfunctions.functions.update","cloudfunctions.operations.get","firebase.projects.get"]
+[debug] [2025-10-20T22:47:46.811Z] Checked if tokens are valid: true, expires at: 1761002305635
+[debug] [2025-10-20T22:47:46.811Z] Checked if tokens are valid: true, expires at: 1761002305635
+[debug] [2025-10-20T22:47:46.812Z] >>> [apiv2][query] POST https://cloudresourcemanager.googleapis.com/v1/projects/appventure-ba3f6:testIamPermissions [none]
+[debug] [2025-10-20T22:47:46.812Z] >>> [apiv2][(partial)header] POST https://cloudresourcemanager.googleapis.com/v1/projects/appventure-ba3f6:testIamPermissions x-goog-quota-user=projects/appventure-ba3f6
+[debug] [2025-10-20T22:47:46.812Z] >>> [apiv2][body] POST https://cloudresourcemanager.googleapis.com/v1/projects/appventure-ba3f6:testIamPermissions {"permissions":["cloudfunctions.functions.create","cloudfunctions.functions.delete","cloudfunctions.functions.get","cloudfunctions.functions.list","cloudfunctions.functions.update","cloudfunctions.operations.get","firebase.projects.get"]}
+[debug] [2025-10-20T22:47:47.932Z] <<< [apiv2][status] POST https://cloudresourcemanager.googleapis.com/v1/projects/appventure-ba3f6:testIamPermissions 200
+[debug] [2025-10-20T22:47:47.932Z] <<< [apiv2][body] POST https://cloudresourcemanager.googleapis.com/v1/projects/appventure-ba3f6:testIamPermissions {"permissions":["cloudfunctions.functions.create","cloudfunctions.functions.delete","cloudfunctions.functions.get","cloudfunctions.functions.list","cloudfunctions.functions.update","cloudfunctions.operations.get","firebase.projects.get"]}
+[debug] [2025-10-20T22:47:47.932Z] Checked if tokens are valid: true, expires at: 1761002305635
+[debug] [2025-10-20T22:47:47.932Z] Checked if tokens are valid: true, expires at: 1761002305635
+[debug] [2025-10-20T22:47:47.932Z] >>> [apiv2][query] POST https://iam.googleapis.com/v1/projects/appventure-ba3f6/serviceAccounts/appventure-ba3f6@appspot.gserviceaccount.com:testIamPermissions [none]
+[debug] [2025-10-20T22:47:47.932Z] >>> [apiv2][body] POST https://iam.googleapis.com/v1/projects/appventure-ba3f6/serviceAccounts/appventure-ba3f6@appspot.gserviceaccount.com:testIamPermissions {"permissions":["iam.serviceAccounts.actAs"]}
+[debug] [2025-10-20T22:47:49.115Z] <<< [apiv2][status] POST https://iam.googleapis.com/v1/projects/appventure-ba3f6/serviceAccounts/appventure-ba3f6@appspot.gserviceaccount.com:testIamPermissions 200
+[debug] [2025-10-20T22:47:49.115Z] <<< [apiv2][body] POST https://iam.googleapis.com/v1/projects/appventure-ba3f6/serviceAccounts/appventure-ba3f6@appspot.gserviceaccount.com:testIamPermissions {"permissions":["iam.serviceAccounts.actAs"]}
+[info] 
+[info] === Deploying to 'appventure-ba3f6'...
+[info] 
+[info] i  deploying functions 
+[info] Running command: npm --prefix "$RESOURCE_DIR" run lint
+[info] +  functions: Finished running predeploy script. 
+[debug] [2025-10-20T22:47:50.306Z] Checked if tokens are valid: true, expires at: 1761002305635
+[debug] [2025-10-20T22:47:50.306Z] Checked if tokens are valid: true, expires at: 1761002305635
+[debug] [2025-10-20T22:47:50.306Z] >>> [apiv2][query] GET https://cloudresourcemanager.googleapis.com/v1/projects/appventure-ba3f6 [none]
+[debug] [2025-10-20T22:47:50.610Z] <<< [apiv2][status] GET https://cloudresourcemanager.googleapis.com/v1/projects/appventure-ba3f6 200
+[debug] [2025-10-20T22:47:50.610Z] <<< [apiv2][body] GET https://cloudresourcemanager.googleapis.com/v1/projects/appventure-ba3f6 {"projectNumber":"682356289941","projectId":"appventure-ba3f6","lifecycleState":"ACTIVE","name":"AppVenture","labels":{"firebase":"enabled","firebase-core":"disabled"},"createTime":"2025-10-17T19:44:12.921030Z"}
+[info] i  functions: preparing codebase default for deployment 
+[info] i  functions: ensuring required API cloudfunctions.googleapis.com is enabled... 
+[info] i  functions: ensuring required API cloudbuild.googleapis.com is enabled... 
+[info] i  artifactregistry: ensuring required API artifactregistry.googleapis.com is enabled... 
+[debug] [2025-10-20T22:47:50.612Z] Checked if tokens are valid: true, expires at: 1761002305635
+[debug] [2025-10-20T22:47:50.612Z] Checked if tokens are valid: true, expires at: 1761002305635
+[debug] [2025-10-20T22:47:50.612Z] >>> [apiv2][query] GET https://firebase.googleapis.com/v1beta1/projects/appventure-ba3f6/adminSdkConfig [none]
+[debug] [2025-10-20T22:47:51.275Z] <<< [apiv2][status] GET https://firebase.googleapis.com/v1beta1/projects/appventure-ba3f6/adminSdkConfig 200
+[debug] [2025-10-20T22:47:51.276Z] <<< [apiv2][body] GET https://firebase.googleapis.com/v1beta1/projects/appventure-ba3f6/adminSdkConfig {"projectId":"appventure-ba3f6","storageBucket":"appventure-ba3f6.firebasestorage.app"}
+[debug] [2025-10-20T22:47:51.276Z] Checked if tokens are valid: true, expires at: 1761002305635
+[debug] [2025-10-20T22:47:51.276Z] Checked if tokens are valid: true, expires at: 1761002305635
+[debug] [2025-10-20T22:47:51.276Z] >>> [apiv2][query] GET https://runtimeconfig.googleapis.com/v1beta1/projects/appventure-ba3f6/configs [none]
+[debug] [2025-10-20T22:47:52.529Z] <<< [apiv2][status] GET https://runtimeconfig.googleapis.com/v1beta1/projects/appventure-ba3f6/configs 200
+[debug] [2025-10-20T22:47:52.529Z] <<< [apiv2][body] GET https://runtimeconfig.googleapis.com/v1beta1/projects/appventure-ba3f6/configs {}
+[debug] [2025-10-20T22:47:52.530Z] Validating nodejs source
+[debug] [2025-10-20T22:47:53.743Z] > [functions] package.json contents: {
+  "name": "functions",
+  "description": "Cloud Functions for Firebase",
+  "scripts": {
+    "lint": "eslint .",
+    "serve": "firebase emulators:start --only functions",
+    "shell": "firebase functions:shell",
+    "start": "npm run shell",
+    "deploy": "firebase deploy --only functions",
+    "logs": "firebase functions:log"
+  },
+  "engines": {
+    "node": "22"
+  },
+  "main": "index.js",
+  "dependencies": {
+    "firebase-admin": "^12.7.0",
+    "firebase-functions": "^6.6.0"
+  },
+  "devDependencies": {
+    "eslint": "^8.15.0",
+    "eslint-config-google": "^0.14.0",
+    "firebase-functions-test": "^3.1.0"
+  },
+  "private": true
+}
+[debug] [2025-10-20T22:47:53.743Z] Building nodejs source
+[info] i  functions: Loading and analyzing source code for codebase default to determine what to deploy 
+[debug] [2025-10-20T22:47:53.744Z] Could not find functions.yaml. Must use http discovery
+[debug] [2025-10-20T22:47:53.754Z] Found firebase-functions binary at 'C:\Users\User\AndroidStudioProjects\ProyectoIoT\functions\node_modules\.bin\firebase-functions'
+[info] Serving at port 8572
+
+[debug] [2025-10-20T22:47:54.566Z] Got response from /__/functions.yaml {"endpoints":{"enviarNotificacion":{"availableMemoryMb":null,"timeoutSeconds":null,"minInstances":null,"maxInstances":null,"ingressSettings":null,"concurrency":null,"serviceAccountEmail":null,"vpc":null,"platform":"gcfv2","labels":{},"callableTrigger":{},"entryPoint":"enviarNotificacion"}},"specVersion":"v1alpha1","requiredAPIs":[],"extensions":{}}

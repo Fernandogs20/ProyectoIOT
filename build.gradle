@@ -1,0 +1,7 @@
+// build.gradle (nivel raíz)
+
+// ✅ Ya no se definen repos aquí, solo los plugins globales
+plugins {
+    id 'com.android.application' version '8.6.0' apply false
+    id 'com.google.gms.google-services' version '4.4.4' apply false
+}

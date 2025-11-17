@@ -1,0 +1,107 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#FCFCFF"
+    android:padding="12dp">
+
+    <!-- ============ ENCABEZADO SOLO CHAT ============ -->
+    <TextView
+        android:id="@+id/tvTitulo"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Mensajes"
+        android:textStyle="bold"
+        android:textSize="20sp"
+        android:textColor="@android:color/black"
+        android:paddingBottom="16dp"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:layout_gravity="center_horizontal"/>
+
+    <!-- ============ BUSCADOR (ARRIBA) ============ -->
+    <EditText
+        android:id="@+id/etBuscar"
+        android:layout_width="0dp"
+        android:layout_height="44dp"
+        android:hint="Buscar por nombre o tour..."
+        android:paddingStart="40dp"
+        android:paddingEnd="12dp"
+        android:background="@drawable/bg_round"
+        android:textColor="#111827"
+        android:textColorHint="#A0A8B3"
+        android:inputType="text"
+        android:drawableStart="@drawable/ic_search"
+        android:drawablePadding="8dp"
+        app:layout_constraintTop_toBottomOf="@id/tvTitulo"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:layout_marginTop="4dp"
+        android:layout_marginBottom="12dp"/>
+
+    <!-- ============ FILTROS (segmento) ============ -->
+    <LinearLayout
+        android:id="@+id/sectionFilters"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:padding="7dp"
+        app:layout_constraintTop_toBottomOf="@id/etBuscar"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:layout_marginTop="8dp">
+
+        <TextView
+            android:id="@+id/chipTodos"
+            android:layout_width="wrap_content"
+            android:layout_height="36dp"
+            android:minWidth="96dp"
+            android:gravity="center"
+            android:paddingHorizontal="14dp"
+            android:text="Todos"
+            android:textStyle="bold"
+            android:textSize="13sp"
+            android:textColor="@android:color/white"
+            android:background="@drawable/bg_chip_filled"/>
+
+        <Space android:layout_width="8dp" android:layout_height="1dp"/>
+
+        <TextView
+            android:id="@+id/chipActivos"
+            android:layout_width="wrap_content"
+            android:layout_height="36dp"
+            android:minWidth="120dp"
+            android:gravity="center"
+            android:paddingHorizontal="14dp"
+            android:text="Tours activos"
+            android:textSize="13sp"
+            android:textColor="#475467"
+            android:background="@drawable/bg_chip_outlined"/>
+    </LinearLayout>
+
+    <View
+        android:id="@+id/dividerTop"
+        android:layout_width="0dp"
+        android:layout_height="1dp"
+        android:background="#E8ECEF"
+        app:layout_constraintTop_toBottomOf="@id/sectionFilters"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        android:layout_marginVertical="10dp"/>
+
+    <!-- ============ LISTA DE CHATS (RecyclerView) ============ -->
+    <androidx.recyclerview.widget.RecyclerView
+        android:id="@+id/recyclerChats"
+        android:layout_width="0dp"
+        android:layout_height="0dp"
+        android:clipToPadding="false"
+        android:paddingHorizontal="8dp"
+        app:layout_constraintTop_toBottomOf="@id/dividerTop"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"/>
+
+</androidx.constraintlayout.widget.ConstraintLayout>

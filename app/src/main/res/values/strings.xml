@@ -1,0 +1,31 @@
+<resources>
+    <string name="app_name">AppVenture</string>
+    <string name="title_home">Home</string>
+    <string name="title_dashboard">Dashboard</string>
+    <string name="title_notifications">Notifications</string>
+    <string name="app_logo">AppVenture</string>
+    <string name="Regresar">Regresar</string>
+    <string name="enviar">enviar</string>
+    <string name="imagen_tour">Imagen del tour</string>
+    <string name="default_web_client_id">682356289941-jpd3duupuldg9dpak46i91n4ipmjmp2c.apps.googleusercontent.com</string>
+    <string name="iniciar_con_google">Iniciar sesión con Google</string>
+    <string name="login">Iniciar sesión</string>
+
+    <!-- Strings para check-in/out -->
+    <string name="generar_qr_title">Código QR</string>
+    <string name="instrucciones_qr">Muestra este código QR al guía para registrar tu asistencia</string>
+    <string name="estado_asistencia">Estado de Asistencia</string>
+    <string name="checkin_pendiente">Check-in: Pendiente</string>
+    <string name="checkout_pendiente">Check-out: Pendiente</string>
+    <string name="checkin_realizado">✓ Check-in Realizado</string>
+    <string name="checkout_realizado">✓ Check-out Realizado</string>
+    <string name="actualizar_estado">Actualizar Estado</string>
+    <string name="asistencia_tour">Asistencia del Tour</string>
+    <string name="realizar_checkin">Realizar Check-in</string>
+    <string name="realizar_checkout">Realizar Check-out</string>
+    <string name="estadisticas_asistencia">Estadísticas de Asistencia</string>
+    <string name="total_clientes">Total\nClientes</string>
+    <string name="checkins_realizados">Check-ins\nRealizados</string>
+    <string name="checkouts_realizados">Check-outs\nRealizados</string>
+
+</resources>

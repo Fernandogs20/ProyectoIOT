@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <color name="teal_200">#FF03DAC5</color>
+    <color name="teal_700">#FF018786</color>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="primary">#006970</color>
+    <color name="teal_primary">#2D9596</color>
+    <color name="teal_dark">#1F6A6B</color>
+    <color name="teal_light">#4FB3B4</color>
+    <color name="inactive">#C0C5C2</color>
+    <color name="gray_dark">#606060</color>
+
+    <!-- Background Colors -->
+    <color name="background_gray">#F5F5F5</color>
+    <color name="input_background">#F8F9FA</color>
+
+    <color name="inactiveChipbg">#eef1f3</color>
+
+
+    <!-- Text Colors -->
+    <color name="text_primary">#2C3E50</color>
+    <color name="text_secondary">#7F8C8D</color>
+    <color name="text_hint">#BDC3C7</color>
+    <color name="star_selected">#FFEB3B</color>
+
+    <!-- Color para estrellas apagadas -->
+    <color name="star_unselected">#9E9E9E</color>
+
+    <!-- Colores adicionales para sistema de administración -->
+    <color name="primary_color">@color/teal_primary</color>
+    <color name="gray">#9E9E9E</color>
+    <color name="dark_gray">#424242</color>
+    <color name="success_color">#4CAF50</color>
+    <color name="error_color">#F44336</color>
+    <color name="warning_color">#FF9800</color>
+    <color name="chip_background_selector">@color/background_gray</color>
+
+    <!-- Colores para niveles de logs -->
+    <color name="info_color">#2196F3</color>      <!-- Azul -->
+    <color name="critical_color">#000000</color>   <!-- Negro -->
+
+    <!-- Colores para Scanner QR -->
+    <color name="zxing_custom_possible_result_points">#C0FFFF00</color>  <!-- Amarillo semi-transparente -->
+    <color name="zxing_custom_result_view">#B0000000</color>             <!-- Overlay oscuro -->
+    <color name="zxing_custom_viewfinder_laser">#FF006970</color>        <!-- Línea de escaneo color primario -->
+    <color name="zxing_custom_viewfinder_mask">#60000000</color>         <!-- Máscara oscura -->
+
+    <!-- Colores para estados de check-in -->
+    <color name="check_in_bg">#E8F5E8</color>      <!-- Verde claro -->
+    <color name="check_in_text">#2E7D32</color>    <!-- Verde oscuro -->
+    <color name="pendiente_bg">#F5F5F5</color>     <!-- Gris claro -->
+    <color name="pendiente_text">#9E9E9E</color>   <!-- Gris -->
+    <!-- Colores para el sistema de check-in/out -->
+    <color name="green_500">#4CAF50</color>
+    <color name="red_500">#F44336</color>
+    <color name="orange_500">#FF9800</color>
+    <color name="blue_500">#2196F3</color>
+    <color name="background_light">#F9F9F9</color>
+
+</resources>
